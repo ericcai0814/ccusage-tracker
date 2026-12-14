@@ -20,7 +20,7 @@ claude_slash_commands: true
 worktree: true
 
 # Custom git worktrees directory
-worktrees_dir: ~/project/ccusage-tracker/.worktrees
+worktrees_dir: ~/project/internal-tools/ccusage-tracker/.worktrees
 
 # Claude Code skill effort levels (low/medium/high/max)
 claude_effort:
